@@ -24,7 +24,9 @@ uploads/
 *.db
 *.sqlite3
 
-# Generated test/temp files
+# Generated test/temp files & private CV generator assets
 evaluation/dataset/files/
+cv_assets/
+scripts/generate_cv.py
 .DS_Store
 *.log

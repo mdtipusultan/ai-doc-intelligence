@@ -1,0 +1,34 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.9.6, pytest-8.4.2, pluggy-1.6.0 -- /Users/hello/.gemini/antigravity/scratch/ai-doc-intelligence/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/hello/.gemini/antigravity/scratch/ai-doc-intelligence/backend
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.12.1, asyncio-1.2.0
+asyncio: mode=strict, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 22 items
+
+tests/test_api.py::test_end_to_end_api_upload_review_correction_search_crossverify_reprocess PASSED [  4%]
+tests/test_cross_verification.py::test_pdf_vs_excel_cross_verification_detects_matches_mismatches_and_missing PASSED [  9%]
+tests/test_cross_verification.py::test_pdf_vs_pdf_fuzzy_ocr_typo_matching PASSED [ 13%]
+tests/test_extraction.py::test_structured_extraction_and_missing_fields_not_invented PASSED [ 18%]
+tests/test_extraction.py::test_anti_hallucination_groundedness_guard PASSED [ 22%]
+tests/test_extraction.py::test_multipage_pdf_segments_multiple_invoices PASSED [ 27%]
+tests/test_extraction.py::test_spreadsheet_groups_multiline_items_per_invoice PASSED [ 31%]
+tests/test_ingestion.py::test_digital_multipage_pdf_ingestion PASSED     [ 36%]
+tests/test_ingestion.py::test_large_streaming_pdf_120_pages PASSED       [ 40%]
+tests/test_ingestion.py::test_scanned_pdf_triggers_ocr_fallback PASSED   [ 45%]
+tests/test_ingestion.py::test_multipage_tiff_and_jpg_ingestion PASSED    [ 50%]
+tests/test_ingestion.py::test_excel_multisheet_xls_and_csv_ingestion PASSED [ 54%]
+tests/test_ingestion.py::test_corrupted_files_raise_clean_error[corrupt.pdf-%PDF-1.4\nnot actually a valid pdf stream!!!] PASSED [ 59%]
+tests/test_ingestion.py::test_corrupted_files_raise_clean_error[corrupt.png-\x89PNG\r\n\x1a\ncorrupted_image_bytes] PASSED [ 63%]
+tests/test_ingestion.py::test_corrupted_files_raise_clean_error[corrupt.xlsx-PK\x03\x04broken_zip_archive] PASSED [ 68%]
+tests/test_ingestion.py::test_corrupted_files_raise_clean_error[corrupt.xls-\xd0\xcf\x11\xe0invalid_ole2_bytes] PASSED [ 72%]
+tests/test_ingestion.py::test_corrupted_files_raise_clean_error[binary.csv-\x00\x01\x02binary_garbage] PASSED [ 77%]
+tests/test_ingestion.py::test_corrupted_files_raise_clean_error[empty.pdf-] PASSED [ 81%]
+tests/test_ocr.py::test_quality_assessment_and_degraded_ocr PASSED       [ 86%]
+tests/test_validation.py::test_valid_invoice_passes_cleanly PASSED       [ 90%]
+tests/test_validation.py::test_math_inconsistencies_and_missing_fields_flagged PASSED [ 95%]
+tests/test_validation.py::test_duplicate_and_near_duplicate_detection PASSED [100%]
+
+============================== 22 passed in 5.15s ==============================

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+
+# Local runtime data & env
+.env
+backend/.env
+frontend/.env.local
+data/
+backend/data/
+uploads/
+*.db
+*.sqlite3
+
+# Generated test/temp files
+evaluation/dataset/files/
+.DS_Store
+*.log

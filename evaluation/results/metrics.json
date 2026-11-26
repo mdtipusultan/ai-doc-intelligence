@@ -1,0 +1,177 @@
+{
+  "dataset": {
+    "total_files": 38,
+    "valid_documents": 32,
+    "corrupted_documents": 6,
+    "total_evaluated_field_instances": 320
+  },
+  "extraction_accuracy": {
+    "overall_field_accuracy": 1.0,
+    "anti_hallucination_null_accuracy": 1.0,
+    "per_field": {
+      "invoice_number": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "samples": 40
+      },
+      "invoice_date": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "samples": 40
+      },
+      "supplier_name": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "samples": 40
+      },
+      "customer_name": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "samples": 40
+      },
+      "subtotal": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "samples": 40
+      },
+      "tax": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "samples": 40
+      },
+      "total": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "samples": 40
+      },
+      "currency": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "samples": 40
+      }
+    }
+  },
+  "reliability": {
+    "valid_document_success_rate": 1.0,
+    "valid_document_failure_rate": 0.0,
+    "corrupted_file_graceful_rejection_rate": 1.0,
+    "validation_anomaly_detection_rate": 1.0
+  },
+  "latency_ms": {
+    "avg": 457.0,
+    "p50": 7.4,
+    "p95": 1527.7
+  },
+  "cross_verification_benchmark": {
+    "source_invoices": 4,
+    "target_invoices": 4,
+    "matched_count": 3,
+    "mismatch_count": 1,
+    "expected_matched": 3,
+    "expected_mismatch": 1,
+    "passed": true
+  },
+  "stress_1000_page_pdf": {
+    "pages": 1000,
+    "invoices_extracted": 1000,
+    "total_seconds": 0.79,
+    "pages_per_second": 1258.5,
+    "peak_traced_memory_mb": 3.1
+  },
+  "by_category": {
+    "digital_pdf": {
+      "files": 8,
+      "succeeded": 8,
+      "failed": 0,
+      "avg_ms": 3.1
+    },
+    "digital_pdf_multipage": {
+      "files": 1,
+      "succeeded": 1,
+      "failed": 0,
+      "avg_ms": 3.4
+    },
+    "digital_pdf_incomplete": {
+      "files": 1,
+      "succeeded": 1,
+      "failed": 0,
+      "avg_ms": 1.7
+    },
+    "scanned_pdf_clean": {
+      "files": 3,
+      "succeeded": 3,
+      "failed": 0,
+      "avg_ms": 940.7
+    },
+    "scanned_pdf_degraded": {
+      "files": 3,
+      "succeeded": 3,
+      "failed": 0,
+      "avg_ms": 1192.5
+    },
+    "image_png": {
+      "files": 2,
+      "succeeded": 2,
+      "failed": 0,
+      "avg_ms": 879.5
+    },
+    "image_jpeg": {
+      "files": 2,
+      "succeeded": 2,
+      "failed": 0,
+      "avg_ms": 809.6
+    },
+    "image_tiff": {
+      "files": 2,
+      "succeeded": 2,
+      "failed": 0,
+      "avg_ms": 2357.6
+    },
+    "spreadsheet_xlsx": {
+      "files": 2,
+      "succeeded": 2,
+      "failed": 0,
+      "avg_ms": 31.2
+    },
+    "spreadsheet_xls": {
+      "files": 2,
+      "succeeded": 2,
+      "failed": 0,
+      "avg_ms": 5.6
+    },
+    "csv": {
+      "files": 2,
+      "succeeded": 2,
+      "failed": 0,
+      "avg_ms": 5.9
+    },
+    "validation_anomaly": {
+      "files": 4,
+      "succeeded": 4,
+      "failed": 0,
+      "avg_ms": 4.1
+    },
+    "corrupted": {
+      "files": 6,
+      "succeeded": 0,
+      "failed": 6,
+      "avg_ms": 0.3
+    }
+  }
+}

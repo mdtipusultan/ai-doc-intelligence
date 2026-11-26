@@ -1,0 +1,897 @@
+{
+  "dataset_version": "1.0.0",
+  "total_labeled_files": 38,
+  "stress_test_file": "stress_1000_pages.pdf",
+  "stress_test_pages": 1000,
+  "items": [
+    {
+      "filename": "digital_01.pdf",
+      "category": "digital_pdf",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-DIG-2026-001",
+          "invoice_date": "2026-10-01",
+          "supplier_name": "MedLife Healthcare Supplies",
+          "customer_name": "Cottage Home Care",
+          "subtotal": 150.0,
+          "tax": 15.0,
+          "total": 165.0,
+          "currency": "USD",
+          "line_items": [
+            {
+              "description": "Supply Package 1",
+              "quantity": 1.0,
+              "unit_price": 150.0,
+              "amount": 150.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "digital_02.pdf",
+      "category": "digital_pdf",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-DIG-2026-002",
+          "invoice_date": "2026-10-02",
+          "supplier_name": "Dhaka Medical Depot Ltd",
+          "customer_name": "Cottage Home Care",
+          "subtotal": 300.0,
+          "tax": 30.0,
+          "total": 330.0,
+          "currency": "BDT",
+          "line_items": [
+            {
+              "description": "Supply Package 2",
+              "quantity": 2.0,
+              "unit_price": 150.0,
+              "amount": 300.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "digital_03.pdf",
+      "category": "digital_pdf",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-DIG-2026-003",
+          "invoice_date": "2026-10-03",
+          "supplier_name": "EuroCare Diagnostics GmbH",
+          "customer_name": "Cottage Home Care",
+          "subtotal": 450.0,
+          "tax": 45.0,
+          "total": 495.0,
+          "currency": "EUR",
+          "line_items": [
+            {
+              "description": "Supply Package 3",
+              "quantity": 3.0,
+              "unit_price": 150.0,
+              "amount": 450.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "digital_04.pdf",
+      "category": "digital_pdf",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-DIG-2026-004",
+          "invoice_date": "2026-10-04",
+          "supplier_name": "BritHealth Services Ltd",
+          "customer_name": "Cottage Home Care",
+          "subtotal": 600.0,
+          "tax": 60.0,
+          "total": 660.0,
+          "currency": "GBP",
+          "line_items": [
+            {
+              "description": "Supply Package 4",
+              "quantity": 4.0,
+              "unit_price": 150.0,
+              "amount": 600.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "digital_05.pdf",
+      "category": "digital_pdf",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-DIG-2026-005",
+          "invoice_date": "2026-10-05",
+          "supplier_name": "Apex Cloud Infrastructure",
+          "customer_name": "Cottage Home Care",
+          "subtotal": 750.0,
+          "tax": 75.0,
+          "total": 825.0,
+          "currency": "USD",
+          "line_items": [
+            {
+              "description": "Supply Package 5",
+              "quantity": 5.0,
+              "unit_price": 150.0,
+              "amount": 750.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "digital_06.pdf",
+      "category": "digital_pdf",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-DIG-2026-006",
+          "invoice_date": "2026-10-06",
+          "supplier_name": "SwiftCare Logistics Corp",
+          "customer_name": "Cottage Home Care",
+          "subtotal": 900.0,
+          "tax": 90.0,
+          "total": 990.0,
+          "currency": "USD",
+          "line_items": [
+            {
+              "description": "Supply Package 6",
+              "quantity": 6.0,
+              "unit_price": 150.0,
+              "amount": 900.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "digital_07.pdf",
+      "category": "digital_pdf",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-DIG-2026-007",
+          "invoice_date": "2026-10-07",
+          "supplier_name": "Prime BioLabs Inc",
+          "customer_name": "Cottage Home Care",
+          "subtotal": 1050.0,
+          "tax": 105.0,
+          "total": 1155.0,
+          "currency": "USD",
+          "line_items": [
+            {
+              "description": "Supply Package 7",
+              "quantity": 7.0,
+              "unit_price": 150.0,
+              "amount": 1050.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "digital_08.pdf",
+      "category": "digital_pdf",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-DIG-2026-008",
+          "invoice_date": "2026-10-08",
+          "supplier_name": "GreenDelta Facility Services",
+          "customer_name": "Cottage Home Care",
+          "subtotal": 1200.0,
+          "tax": 120.0,
+          "total": 1320.0,
+          "currency": "BDT",
+          "line_items": [
+            {
+              "description": "Supply Package 8",
+              "quantity": 8.0,
+              "unit_price": 150.0,
+              "amount": 1200.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "digital_multipage_batch.pdf",
+      "category": "digital_pdf_multipage",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-MULTI-001",
+          "invoice_date": "2026-11-01",
+          "supplier_name": "Batch Supplier 1 Ltd",
+          "customer_name": "Care Guide BD",
+          "subtotal": 200.0,
+          "tax": 10.0,
+          "total": 210.0,
+          "currency": "USD",
+          "line_items": [
+            {
+              "description": "Batch Item 1",
+              "quantity": 2.0,
+              "unit_price": 100.0,
+              "amount": 200.0
+            }
+          ]
+        },
+        {
+          "invoice_number": "INV-MULTI-002",
+          "invoice_date": "2026-11-02",
+          "supplier_name": "Batch Supplier 2 Ltd",
+          "customer_name": "Care Guide BD",
+          "subtotal": 400.0,
+          "tax": 20.0,
+          "total": 420.0,
+          "currency": "USD",
+          "line_items": [
+            {
+              "description": "Batch Item 2",
+              "quantity": 2.0,
+              "unit_price": 200.0,
+              "amount": 400.0
+            }
+          ]
+        },
+        {
+          "invoice_number": "INV-MULTI-003",
+          "invoice_date": "2026-11-03",
+          "supplier_name": "Batch Supplier 3 Ltd",
+          "customer_name": "Care Guide BD",
+          "subtotal": 600.0,
+          "tax": 30.0,
+          "total": 630.0,
+          "currency": "USD",
+          "line_items": [
+            {
+              "description": "Batch Item 3",
+              "quantity": 2.0,
+              "unit_price": 300.0,
+              "amount": 600.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "digital_incomplete.pdf",
+      "category": "digital_pdf_incomplete",
+      "expect_success": true,
+      "expected_valid": false,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-INC-001",
+          "invoice_date": "2026-11-12",
+          "supplier_name": "Sparse Docs Vendor Ltd",
+          "customer_name": null,
+          "subtotal": 420.0,
+          "tax": null,
+          "total": 420.0,
+          "currency": "USD",
+          "line_items": []
+        }
+      ]
+    },
+    {
+      "filename": "scanned_clean_01.pdf",
+      "category": "scanned_pdf_clean",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-SCN-2026-001",
+          "invoice_date": "2026-10-11",
+          "supplier_name": "ScanCare Provider 1 Ltd",
+          "customer_name": "Cottage Home Care",
+          "subtotal": 300.0,
+          "tax": 30.0,
+          "total": 330.0,
+          "currency": "USD",
+          "line_items": [
+            {
+              "description": "Clinical Kit 1",
+              "quantity": 3.0,
+              "unit_price": 100.0,
+              "amount": 300.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "scanned_clean_02.pdf",
+      "category": "scanned_pdf_clean",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-SCN-2026-002",
+          "invoice_date": "2026-10-12",
+          "supplier_name": "ScanCare Provider 2 Ltd",
+          "customer_name": "Cottage Home Care",
+          "subtotal": 600.0,
+          "tax": 60.0,
+          "total": 660.0,
+          "currency": "USD",
+          "line_items": [
+            {
+              "description": "Clinical Kit 2",
+              "quantity": 3.0,
+              "unit_price": 200.0,
+              "amount": 600.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "scanned_clean_03.pdf",
+      "category": "scanned_pdf_clean",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-SCN-2026-003",
+          "invoice_date": "2026-10-13",
+          "supplier_name": "ScanCare Provider 3 Ltd",
+          "customer_name": "Cottage Home Care",
+          "subtotal": 900.0,
+          "tax": 90.0,
+          "total": 990.0,
+          "currency": "USD",
+          "line_items": [
+            {
+              "description": "Clinical Kit 3",
+              "quantity": 3.0,
+              "unit_price": 300.0,
+              "amount": 900.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "scanned_degraded_04.pdf",
+      "category": "scanned_pdf_degraded",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-SCN-2026-004",
+          "invoice_date": "2026-10-14",
+          "supplier_name": "ScanCare Provider 4 Ltd",
+          "customer_name": "Cottage Home Care",
+          "subtotal": 1200.0,
+          "tax": 120.0,
+          "total": 1320.0,
+          "currency": "USD",
+          "line_items": [
+            {
+              "description": "Clinical Kit 4",
+              "quantity": 3.0,
+              "unit_price": 400.0,
+              "amount": 1200.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "scanned_degraded_05.pdf",
+      "category": "scanned_pdf_degraded",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-SCN-2026-005",
+          "invoice_date": "2026-10-15",
+          "supplier_name": "ScanCare Provider 5 Ltd",
+          "customer_name": "Cottage Home Care",
+          "subtotal": 1500.0,
+          "tax": 150.0,
+          "total": 1650.0,
+          "currency": "USD",
+          "line_items": [
+            {
+              "description": "Clinical Kit 5",
+              "quantity": 3.0,
+              "unit_price": 500.0,
+              "amount": 1500.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "scanned_degraded_06.pdf",
+      "category": "scanned_pdf_degraded",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-SCN-2026-006",
+          "invoice_date": "2026-10-16",
+          "supplier_name": "ScanCare Provider 6 Ltd",
+          "customer_name": "Cottage Home Care",
+          "subtotal": 1800.0,
+          "tax": 180.0,
+          "total": 1980.0,
+          "currency": "USD",
+          "line_items": [
+            {
+              "description": "Clinical Kit 6",
+              "quantity": 3.0,
+              "unit_price": 600.0,
+              "amount": 1800.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "img_clean_01.png",
+      "category": "image_png",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-IMG-011",
+          "invoice_date": "2026-11-02",
+          "supplier_name": "Image Vendor 1 Inc",
+          "customer_name": "Care Guide BD",
+          "subtotal": 500.0,
+          "tax": 50.0,
+          "total": 550.0,
+          "currency": "USD",
+          "line_items": []
+        }
+      ]
+    },
+    {
+      "filename": "img_degraded_02.png",
+      "category": "image_png",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-IMG-021",
+          "invoice_date": "2026-11-03",
+          "supplier_name": "Image Vendor 2 Inc",
+          "customer_name": "Care Guide BD",
+          "subtotal": 750.0,
+          "tax": 75.0,
+          "total": 825.0,
+          "currency": "USD",
+          "line_items": []
+        }
+      ]
+    },
+    {
+      "filename": "img_clean_03.jpg",
+      "category": "image_jpeg",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-IMG-031",
+          "invoice_date": "2026-11-04",
+          "supplier_name": "Image Vendor 3 Inc",
+          "customer_name": "Care Guide BD",
+          "subtotal": 1000.0,
+          "tax": 100.0,
+          "total": 1100.0,
+          "currency": "USD",
+          "line_items": []
+        }
+      ]
+    },
+    {
+      "filename": "img_degraded_04.jpg",
+      "category": "image_jpeg",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-IMG-041",
+          "invoice_date": "2026-11-05",
+          "supplier_name": "Image Vendor 4 Inc",
+          "customer_name": "Care Guide BD",
+          "subtotal": 1250.0,
+          "tax": 125.0,
+          "total": 1375.0,
+          "currency": "USD",
+          "line_items": []
+        }
+      ]
+    },
+    {
+      "filename": "img_multipage_05.tiff",
+      "category": "image_tiff",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-IMG-051",
+          "invoice_date": "2026-11-06",
+          "supplier_name": "Image Vendor 5 Inc",
+          "customer_name": "Care Guide BD",
+          "subtotal": 1500.0,
+          "tax": 150.0,
+          "total": 1650.0,
+          "currency": "USD",
+          "line_items": []
+        },
+        {
+          "invoice_number": "INV-IMG-052",
+          "invoice_date": "2026-11-07",
+          "supplier_name": "Image Vendor 5 Inc",
+          "customer_name": "Care Guide BD",
+          "subtotal": 1750.0,
+          "tax": 175.0,
+          "total": 1925.0,
+          "currency": "USD",
+          "line_items": []
+        }
+      ]
+    },
+    {
+      "filename": "img_multipage_06.tif",
+      "category": "image_tiff",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-IMG-061",
+          "invoice_date": "2026-11-07",
+          "supplier_name": "Image Vendor 6 Inc",
+          "customer_name": "Care Guide BD",
+          "subtotal": 1750.0,
+          "tax": 175.0,
+          "total": 1925.0,
+          "currency": "USD",
+          "line_items": []
+        },
+        {
+          "invoice_number": "INV-IMG-062",
+          "invoice_date": "2026-11-08",
+          "supplier_name": "Image Vendor 6 Inc",
+          "customer_name": "Care Guide BD",
+          "subtotal": 2000.0,
+          "tax": 200.0,
+          "total": 2200.0,
+          "currency": "USD",
+          "line_items": []
+        }
+      ]
+    },
+    {
+      "filename": "ledger_multisheet_01.xlsx",
+      "category": "spreadsheet_xlsx",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-XLS-101",
+          "invoice_date": "2026-10-05",
+          "supplier_name": "CareTech Systems Ltd",
+          "customer_name": "Cottage Home Care",
+          "subtotal": 1200.0,
+          "tax": 120.0,
+          "total": 1320.0,
+          "currency": "USD",
+          "line_items": [
+            {
+              "description": "Annual License",
+              "quantity": 4.0,
+              "unit_price": 300.0,
+              "amount": 1200.0
+            }
+          ]
+        },
+        {
+          "invoice_number": "INV-XLS-102",
+          "invoice_date": "2026-10-08",
+          "supplier_name": "Dhaka Pharma Ltd",
+          "customer_name": "Care Guide BD",
+          "subtotal": 800.0,
+          "tax": 80.0,
+          "total": 880.0,
+          "currency": "BDT",
+          "line_items": [
+            {
+              "description": "First Aid Kits",
+              "quantity": 8.0,
+              "unit_price": 100.0,
+              "amount": 800.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "ledger_crossverify_02.xlsx",
+      "category": "spreadsheet_xlsx",
+      "expect_success": true,
+      "expected_valid": false,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-DIG-2026-001",
+          "invoice_date": "2026-10-01",
+          "supplier_name": "MedLife Healthcare Supplies",
+          "customer_name": "Cottage Home Care",
+          "subtotal": 150.0,
+          "tax": 15.0,
+          "total": 165.0,
+          "currency": "USD",
+          "line_items": []
+        },
+        {
+          "invoice_number": "INV-DIG-2026-002",
+          "invoice_date": "2026-10-02",
+          "supplier_name": "Dhaka Medical Depot Ltd",
+          "customer_name": "Cottage Home Care",
+          "subtotal": 300.0,
+          "tax": 30.0,
+          "total": 330.0,
+          "currency": "BDT",
+          "line_items": []
+        },
+        {
+          "invoice_number": "INV-DIG-2026-003",
+          "invoice_date": "2026-10-03",
+          "supplier_name": "EuroCare Diagnostics GmbH",
+          "customer_name": "Cottage Home Care",
+          "subtotal": 450.0,
+          "tax": 45.0,
+          "total": 545.0,
+          "currency": "EUR",
+          "line_items": []
+        },
+        {
+          "invoice_number": "INV-DIG-2026-004",
+          "invoice_date": "2026-10-04",
+          "supplier_name": "BritHealth Services Ltd",
+          "customer_name": "Cottage Home Care",
+          "subtotal": 600.0,
+          "tax": 60.0,
+          "total": 660.0,
+          "currency": "GBP",
+          "line_items": []
+        }
+      ]
+    },
+    {
+      "filename": "legacy_01.xls",
+      "category": "spreadsheet_xls",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-OLD-001",
+          "invoice_date": "2026-09-11",
+          "supplier_name": "Legacy Medical Co 1",
+          "customer_name": "Cottage Home Care",
+          "subtotal": 400.0,
+          "tax": 40.0,
+          "total": 440.0,
+          "currency": "USD",
+          "line_items": []
+        }
+      ]
+    },
+    {
+      "filename": "legacy_02.xls",
+      "category": "spreadsheet_xls",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-OLD-002",
+          "invoice_date": "2026-09-12",
+          "supplier_name": "Legacy Medical Co 2",
+          "customer_name": "Cottage Home Care",
+          "subtotal": 800.0,
+          "tax": 80.0,
+          "total": 880.0,
+          "currency": "USD",
+          "line_items": []
+        }
+      ]
+    },
+    {
+      "filename": "invoices_comma.csv",
+      "category": "csv",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-CSV-001",
+          "invoice_date": "2026-11-15",
+          "supplier_name": "CSV Supply Partners",
+          "customer_name": "Care Guide BD",
+          "subtotal": 600.0,
+          "tax": 60.0,
+          "total": 660.0,
+          "currency": "USD",
+          "line_items": []
+        }
+      ]
+    },
+    {
+      "filename": "invoices_semicolon.csv",
+      "category": "csv",
+      "expect_success": true,
+      "expected_valid": true,
+      "ground_truth": [
+        {
+          "invoice_number": "INV-CSV-002",
+          "invoice_date": "2026-11-15",
+          "supplier_name": "CSV Supply Partners",
+          "customer_name": "Care Guide BD",
+          "subtotal": 900.0,
+          "tax": 90.0,
+          "total": 990.0,
+          "currency": "EUR",
+          "line_items": []
+        }
+      ]
+    },
+    {
+      "filename": "anomaly_math_mismatch.pdf",
+      "category": "validation_anomaly",
+      "expect_success": true,
+      "expected_valid": false,
+      "expected_issue_code": "TOTAL_RECONCILIATION_MISMATCH",
+      "ground_truth": [
+        {
+          "invoice_number": "INV-ANOM-001",
+          "invoice_date": "2026-11-01",
+          "supplier_name": "MathErr Supplies",
+          "customer_name": "Cottage Home Care",
+          "subtotal": 500.0,
+          "tax": 50.0,
+          "total": 620.0,
+          "currency": "USD",
+          "line_items": [
+            {
+              "description": "Monitors",
+              "quantity": 5.0,
+              "unit_price": 100.0,
+              "amount": 500.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "anomaly_line_mismatch.pdf",
+      "category": "validation_anomaly",
+      "expect_success": true,
+      "expected_valid": false,
+      "expected_issue_code": "LINE_ITEM_MATH_MISMATCH",
+      "ground_truth": [
+        {
+          "invoice_number": "INV-ANOM-002",
+          "invoice_date": "2026-11-02",
+          "supplier_name": "LineErr Corp",
+          "customer_name": "Cottage Home Care",
+          "subtotal": 300.0,
+          "tax": 30.0,
+          "total": 330.0,
+          "currency": "USD",
+          "line_items": [
+            {
+              "description": "Gloves",
+              "quantity": 3.0,
+              "unit_price": 100.0,
+              "amount": 250.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "anomaly_missing_invnum.pdf",
+      "category": "validation_anomaly",
+      "expect_success": true,
+      "expected_valid": false,
+      "expected_issue_code": "MISSING_REQUIRED_FIELD",
+      "ground_truth": [
+        {
+          "invoice_number": null,
+          "invoice_date": "2026-11-03",
+          "supplier_name": "NoNum Services",
+          "customer_name": "Care Guide BD",
+          "subtotal": 100.0,
+          "tax": 10.0,
+          "total": 110.0,
+          "currency": "USD",
+          "line_items": []
+        }
+      ]
+    },
+    {
+      "filename": "anomaly_negative_tax.pdf",
+      "category": "validation_anomaly",
+      "expect_success": true,
+      "expected_valid": false,
+      "expected_issue_code": "NEGATIVE_AMOUNT",
+      "ground_truth": [
+        {
+          "invoice_number": "INV-ANOM-004",
+          "invoice_date": "2026-11-04",
+          "supplier_name": "NegTax Inc",
+          "customer_name": "Care Guide BD",
+          "subtotal": 200.0,
+          "tax": -20.0,
+          "total": 180.0,
+          "currency": "USD",
+          "line_items": []
+        }
+      ]
+    },
+    {
+      "filename": "corrupt_01.pdf",
+      "category": "corrupted",
+      "expect_success": false,
+      "expected_valid": false,
+      "ground_truth": []
+    },
+    {
+      "filename": "corrupt_02.png",
+      "category": "corrupted",
+      "expect_success": false,
+      "expected_valid": false,
+      "ground_truth": []
+    },
+    {
+      "filename": "corrupt_03.xlsx",
+      "category": "corrupted",
+      "expect_success": false,
+      "expected_valid": false,
+      "ground_truth": []
+    },
+    {
+      "filename": "corrupt_04.xls",
+      "category": "corrupted",
+      "expect_success": false,
+      "expected_valid": false,
+      "ground_truth": []
+    },
+    {
+      "filename": "corrupt_05.csv",
+      "category": "corrupted",
+      "expect_success": false,
+      "expected_valid": false,
+      "ground_truth": []
+    },
+    {
+      "filename": "corrupt_06_empty.pdf",
+      "category": "corrupted",
+      "expect_success": false,
+      "expected_valid": false,
+      "ground_truth": []
+    }
+  ]
+}
